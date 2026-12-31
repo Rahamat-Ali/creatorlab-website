@@ -17,7 +17,7 @@ h2{font-size:clamp(28px,3.5vw,40px);line-height:1.15;margin:0 0 12px}h3{margin:0
 .lead{color:var(--muted);font-size:19px;max-width:620px}
 .hero img{width:100%;border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.5);border:1px solid var(--line)}
 section{padding:56px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:28px}
-.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;height:100%}.card .btn{margin-top:auto;align-self:flex-start}.card .price{margin-top:auto;padding-top:16px}.card .price+.btn{margin-top:12px}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:16px}
 .badge{display:inline-block;background:rgba(245,185,66,.15);color:var(--gold);font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;margin-bottom:10px}
 .price{font-size:28px;font-weight:900;color:var(--green)}.was{color:var(--muted);text-decoration:line-through;margin-left:8px}
