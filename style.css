@@ -39,3 +39,9 @@ article{max-width:760px;margin:0 auto}article h2{margin-top:36px;font-size:28px}
 .card:hover img{transform:scale(1.04);filter:brightness(1.12)}
 .card .btn{margin-top:10px}
 .card .price{margin-top:auto}
+
+.grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card .price{min-height:64px;display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px}
+.card .btn{width:100%;text-align:center}
